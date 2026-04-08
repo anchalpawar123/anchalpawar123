@@ -11,8 +11,8 @@
 - 💻 I am a **Full Stack Developer (MERN)**
 - 🚀 Skilled in **Frontend + Backend Development**
 - 🧠 Strong in **C++ and C Programming**
-- 🎯 Goal: **Get a good Internship & Placement**
-- ⚡ I love building **real-world projects & UI designs**
+- 🎯 Goal: **Get Internship & Placement**
+- ⚡ Love building **real-world projects & UI**
 
 ---
 
@@ -20,7 +20,7 @@
 
 ### 🌐 Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
 </p>
 
 ### ⚙️ Backend
@@ -47,10 +47,20 @@
 
 ## 📂 Featured Projects
 
-- 🛒 **Amazon Clone** – HTML, CSS, JavaScript  
-- 🌱 **Plantation Website** – Responsive UI + React  
-- 🏥 **NGO Website (SakarSeva)** – Social Impact Project  
-- 💰 **Loan Website** – Clean UI Design  
+- 🎓 **Your Dues (No Dues System)**  
+  Full Stack MERN project with student & faculty dashboard, leave management, approval system, and reports.
+
+- 🏥 **NGO Website (SakarSeva)**  
+  A responsive website for social service organization with clean UI.
+
+- 🛒 **Amazon Clone**  
+  Frontend clone using HTML, CSS, JavaScript.
+
+- 🌱 **Plantation Website**  
+  React-based project with plant information and UI design.
+
+- 💰 **Loan Website**  
+  Informational website with responsive layout.
 
 ---
 
@@ -91,5 +101,6 @@
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
-</p>
+</p> 
+ 
  
