@@ -1,39 +1,95 @@
-## Hi there 👋
-
  <h1 align="center">Hi 👋, I'm Anchal Pawar</h1>
-<h3 align="center">Frontend Developer | MERN Stack Learner 🚀</h3>
+<h3 align="center">🚀 Full Stack Developer | MERN Stack | C++ Programmer</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Full+Stack+Developer;MERN+Stack+Developer;C%2B%2B+Programmer;Building+Real+World+Projects;Always+Learning+New+Things" />
+</p>
 
 ---
 
 ## 👩‍💻 About Me
-- 🌱 Currently learning **MERN Stack**
-- 💻 Love building frontend projects
-- 🎯 Goal: Get Internship in 6 months
-- ⚡ Interested in design + development
+- 💻 I am a **Full Stack Developer (MERN)**
+- 🚀 Skilled in **Frontend + Backend Development**
+- 🧠 Strong in **C++ and C Programming**
+- 🎯 Goal: **Get a good Internship & Placement**
+- ⚡ I love building **real-world projects & UI designs**
 
 ---
 
-## 🚀 Skills
-- HTML | CSS | JavaScript
-- React.js (Learning)
-- Node.js (Basics)
+## 🚀 Tech Stack
+
+### 🌐 Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
+</p>
+
+### ⚙️ Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+### 🗄️ Database
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb" />
+</p>
+
+### 💻 Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,c,js" />
+</p>
+
+### 🛠️ Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
 
 ---
 
-## 📂 Projects
-- 🛒 Amazon Clone (Frontend)
-- 🌱 Plantation Website
-- 🏥 NGO Website (SakarSeva)
-- 💰 Loan Website
+## 📂 Featured Projects
+
+- 🛒 **Amazon Clone** – HTML, CSS, JavaScript  
+- 🌱 **Plantation Website** – Responsive UI + React  
+- 🏥 **NGO Website (SakarSeva)** – Social Impact Project  
+- 💰 **Loan Website** – Clean UI Design  
 
 ---
 
 ## 📊 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=anchalpawar123&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=anchalpawar123&layout=compact&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=anchalpawar123&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=anchalpawar123&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anchalpawar123&layout=compact&theme=tokyonight" />
+</p>
 
 ---
 
-## 🔗 Connect with me
-- 📧 Email: your-email@gmail.com
+## 🏆 Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=anchalpawar123&theme=tokyonight&no-frame=true&row=1&column=6" />
+</p>
+
+---
+
+## 🌐 Connect with Me
+
+<p align="center">
+  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"></a>
+  <a href="#"><img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail"></a>
+</p>
+
+---
+
+## 🔥 Fun Animation
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
+</p>
+ 
